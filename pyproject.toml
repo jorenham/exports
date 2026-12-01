@@ -36,13 +36,13 @@ Funding = "https://github.com/sponsors/jorenham"
 
 [dependency-groups]
 dev = [
-  "mypy==2.4.0",
+  "mypy==2.4.1",
   "basedpyright==1.40.2",
-  "pyrefly==1.4.0",
+  "pyrefly==1.5.0",
   "pytest>=9.1.1",
   "ruff>=0.17.0",
   "sp-repo-review[cli]>=2026.8.14",
-  "ty==0.0.91",
+  "ty==0.0.109",
 ]
 
 # mypy
