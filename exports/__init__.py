@@ -92,7 +92,7 @@ def export(obj: str | _T, /, *, threadsafe: bool = False) -> Callable[[_T], _T] 
             warnings.warn(f"{name!r} already exported", stacklevel=2)
         else:
             exports.append(name)
-        module.__all__ = exports  # type: ignore[attr-defined]  # pyright: ignore[reportAttributeAccessIssue]  # ty: ignore[unresolved-attribute]
+        module.__all__ = exports  # type: ignore[attr-defined]  # pyright: ignore[reportAttributeAccessIssue]  # ty: ignore[missing-attribute]
 
     return res
 
