@@ -42,7 +42,7 @@ dev = [
   "pytest>=9.1.1",
   "ruff>=0.17.0",
   "sp-repo-review[cli]>=2026.8.14",
-  "ty==0.0.91",
+  "ty==1.0.0",
 ]
 
 # mypy
